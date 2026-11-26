@@ -1,0 +1,100 @@
+Feature Group,Feature Name,Data Type
+Flow Identification,Flow ID,str
+Flow Identification,Source IP,str
+Flow Identification,Source Port,int64
+Flow Identification,Destination IP,str
+Flow Identification,Destination Port,int64
+Flow Identification,Protocol,int64
+Time Information,Timestamp,datetime64[us]
+Time Information,Flow Duration,float64
+Forward Traffic,Fwd Packet Length Max,int64
+Forward Traffic,Fwd Packet Length Min,int64
+Forward Traffic,Fwd Packet Length Mean,float64
+Forward Traffic,Fwd Packet Length Std,float64
+Forward Traffic,Fwd IAT Total,float64
+Forward Traffic,Fwd IAT Mean,float64
+Forward Traffic,Fwd IAT Std,float64
+Forward Traffic,Fwd IAT Max,float64
+Forward Traffic,Fwd IAT Min,float64
+Forward Traffic,Fwd PSH Flags,int64
+Forward Traffic,Fwd URG Flags,int64
+Forward Traffic,Fwd Header Length,int64
+Forward Traffic,Fwd Packets/s,float64
+Forward Traffic,Fwd Header Length.1,int64
+Forward Traffic,Fwd Avg Bytes/Bulk,int64
+Forward Traffic,Fwd Avg Packets/Bulk,int64
+Forward Traffic,Fwd Avg Bulk Rate,int64
+Forward Traffic,Total Fwd Packets,int64
+Forward Traffic,Total Length of Fwd Packets,int64
+Backward Traffic,Bwd Packet Length Max,int64
+Backward Traffic,Bwd Packet Length Min,int64
+Backward Traffic,Bwd Packet Length Mean,float64
+Backward Traffic,Bwd Packet Length Std,float64
+Backward Traffic,Bwd IAT Total,float64
+Backward Traffic,Bwd IAT Mean,float64
+Backward Traffic,Bwd IAT Std,float64
+Backward Traffic,Bwd IAT Max,float64
+Backward Traffic,Bwd IAT Min,float64
+Backward Traffic,Bwd PSH Flags,int64
+Backward Traffic,Bwd URG Flags,int64
+Backward Traffic,Bwd Header Length,int64
+Backward Traffic,Bwd Packets/s,float64
+Backward Traffic,Bwd Avg Bytes/Bulk,int64
+Backward Traffic,Bwd Avg Packets/Bulk,int64
+Backward Traffic,Bwd Avg Bulk Rate,int64
+Backward Traffic,Total Backward Packets,int64
+Backward Traffic,Total Length of Bwd Packets,float64
+Flow Rate,Flow Bytes/s,float64
+Flow Rate,Flow Packets/s,float64
+Flow Rate,Fwd Packets/s,float64
+Flow Rate,Bwd Packets/s,float64
+Inter-Arrival Time,Flow IAT Mean,float64
+Inter-Arrival Time,Flow IAT Std,float64
+Inter-Arrival Time,Flow IAT Max,float64
+Inter-Arrival Time,Flow IAT Min,float64
+Inter-Arrival Time,Fwd IAT Total,float64
+Inter-Arrival Time,Fwd IAT Mean,float64
+Inter-Arrival Time,Fwd IAT Std,float64
+Inter-Arrival Time,Fwd IAT Max,float64
+Inter-Arrival Time,Fwd IAT Min,float64
+Inter-Arrival Time,Bwd IAT Total,float64
+Inter-Arrival Time,Bwd IAT Mean,float64
+Inter-Arrival Time,Bwd IAT Std,float64
+Inter-Arrival Time,Bwd IAT Max,float64
+Inter-Arrival Time,Bwd IAT Min,float64
+Packet Characteristics,Fwd Packet Length Max,int64
+Packet Characteristics,Fwd Packet Length Min,int64
+Packet Characteristics,Fwd Packet Length Mean,float64
+Packet Characteristics,Fwd Packet Length Std,float64
+Packet Characteristics,Bwd Packet Length Max,int64
+Packet Characteristics,Bwd Packet Length Min,int64
+Packet Characteristics,Bwd Packet Length Mean,float64
+Packet Characteristics,Bwd Packet Length Std,float64
+Packet Characteristics,Min Packet Length,int64
+Packet Characteristics,Max Packet Length,int64
+Packet Characteristics,Packet Length Mean,float64
+Packet Characteristics,Packet Length Std,float64
+Packet Characteristics,Packet Length Variance,float64
+Packet Characteristics,Average Packet Size,float64
+TCP Flags,Fwd PSH Flags,int64
+TCP Flags,Bwd PSH Flags,int64
+TCP Flags,Fwd URG Flags,int64
+TCP Flags,Bwd URG Flags,int64
+TCP Flags,FIN Flag Count,int64
+TCP Flags,SYN Flag Count,int64
+TCP Flags,RST Flag Count,int64
+TCP Flags,PSH Flag Count,int64
+TCP Flags,ACK Flag Count,int64
+TCP Flags,URG Flag Count,int64
+TCP Flags,CWE Flag Count,int64
+TCP Flags,ECE Flag Count,int64
+Active and Idle Information,Active Mean,float64
+Active and Idle Information,Active Std,float64
+Active and Idle Information,Active Max,float64
+Active and Idle Information,Active Min,float64
+Active and Idle Information,Idle Mean,float64
+Active and Idle Information,Idle Std,float64
+Active and Idle Information,Idle Max,float64
+Active and Idle Information,Idle Min,float64
+Traffic Classification,Label,str
+Traffic Classification,Traffic Type,str

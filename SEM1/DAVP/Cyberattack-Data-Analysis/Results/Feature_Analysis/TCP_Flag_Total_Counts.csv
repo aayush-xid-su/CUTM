@@ -1,0 +1,13 @@
+TCP Flag,Total Count
+ACK Flag Count,289567
+PSH Flag Count,134172
+FIN Flag Count,67401
+URG Flag Count,45961
+SYN Flag Count,29233
+Fwd PSH Flags,29233
+ECE Flag Count,235
+RST Flag Count,234
+Bwd URG Flags,0
+Fwd URG Flags,0
+Bwd PSH Flags,0
+CWE Flag Count,0

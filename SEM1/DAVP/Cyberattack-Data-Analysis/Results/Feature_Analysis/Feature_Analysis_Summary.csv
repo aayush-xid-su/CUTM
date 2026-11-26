@@ -1,0 +1,8 @@
+Feature Group,Observation
+Forward and Backward Flow,Backward traffic has a higher average packet size and total transferred bytes than forward traffic in the overall dataset.
+Packet Characteristics,"Packet sizes show considerable variation. Mean values are generally higher than median values, indicating skewed distributions."
+Flow Rates,Flow transmission rates vary considerably. Some flow-rate features contain missing values following the data cleaning process.
+TCP Flags,TCP flag counts differ across features. A zero median does not imply that a flag is absent from all records.
+BENIGN vs ATTACK,The median values of selected network features differ between BENIGN and ATTACK traffic.
+Attack Categories,"Different attack labels exhibit different median flow durations, packet counts, transmission rates, and packet sizes."
+Data Distribution,"Several network features are highly skewed and contain extreme values, making median and percentile comparisons useful."
