@@ -1,0 +1,3 @@
+101,Ayush,21,MCA
+88,Priyanshu,22,MCA
+100,Siba,20,MCA
